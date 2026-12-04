@@ -4,6 +4,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
+        PATH = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
     }
 
     stages {
@@ -15,7 +16,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'set "PATH=%PATH%;C:\\Program Files\\Docker\\Docker\\resources\\bin" && docker build -t localhost:5000/abh-app:4 -t localhost:5000/abh-app:latest .'
+                bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python314\\python.exe app.py'
             }
         }
 
