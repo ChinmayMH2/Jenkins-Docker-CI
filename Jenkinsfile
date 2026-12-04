@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python314\\python.exe app.py'
+                bat 'set "PATH=%PATH%;C:\\Program Files\\Docker\\Docker\\resources\\bin" && docker build -t localhost:5000/abh-app:4 -t localhost:5000/abh-app:latest .'
             }
         }
 
